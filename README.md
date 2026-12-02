@@ -44,6 +44,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1480-running-sum-of-1d-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1563-stone-game-v](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1563-stone-game-v) |
+| [1732-find-the-highest-altitude](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -244,6 +245,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1140-stone-game-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1140-stone-game-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1480-running-sum-of-1d-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1732-find-the-highest-altitude](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greedy
