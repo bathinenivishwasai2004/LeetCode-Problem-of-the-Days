@@ -48,6 +48,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [1991-find-the-middle-index-in-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2029-stone-game-ix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -247,6 +248,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1732-find-the-highest-altitude](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
+| [1991-find-the-middle-index-in-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1991-find-the-middle-index-in-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greedy
 |  |
