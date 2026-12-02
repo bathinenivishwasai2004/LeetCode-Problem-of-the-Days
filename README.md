@@ -19,6 +19,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0209-minimum-size-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0414-third-maximum-number) |
@@ -236,6 +237,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
 | [1004-max-consecutive-ones-iii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1140-stone-game-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1480-running-sum-of-1d-array) |
@@ -426,4 +428,8 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1661-average-time-of-process-per-machine](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1757-recyclable-and-low-fat-products) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
