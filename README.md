@@ -39,6 +39,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1406-stone-game-iii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1480-running-sum-of-1d-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1563-stone-game-v](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
@@ -237,6 +238,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0209-minimum-size-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1140-stone-game-ii) |
+| [1480-running-sum-of-1d-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1480-running-sum-of-1d-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3312-sorted-gcd-pair-queries) |
