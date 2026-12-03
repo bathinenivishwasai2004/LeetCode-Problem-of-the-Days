@@ -24,6 +24,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0414-third-maximum-number) |
 | [0486-predict-the-winner](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0486-predict-the-winner) |
+| [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0704-binary-search) |
@@ -213,6 +214,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0268-missing-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0904-fruit-into-baskets](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0904-fruit-into-baskets) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -241,6 +243,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1140-stone-game-ii) |
