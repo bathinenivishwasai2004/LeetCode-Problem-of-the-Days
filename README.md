@@ -24,6 +24,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0414-third-maximum-number) |
 | [0486-predict-the-winner](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0486-predict-the-winner) |
+| [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0643-maximum-average-subarray-i) |
@@ -75,6 +76,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0172-factorial-trailing-zeroes](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0486-predict-the-winner) |
+| [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0836-rectangle-overlap) |
@@ -215,6 +217,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0268-missing-number](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0904-fruit-into-baskets](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -245,6 +248,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -444,4 +448,8 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
