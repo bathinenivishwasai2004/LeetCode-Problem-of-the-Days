@@ -55,6 +55,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1991-find-the-middle-index-in-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2029-stone-game-ix) |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -367,6 +368,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 ## Depth-First Search
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -377,6 +379,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 ## Graph Theory
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3310-remove-methods-from-project) |
 ## Nim Game
 |  |
@@ -461,4 +464,16 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0523-continuous-subarray-sum) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
