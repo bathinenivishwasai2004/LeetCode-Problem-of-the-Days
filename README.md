@@ -286,6 +286,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0020-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0125-valid-palindrome) |
 | [0316-remove-duplicate-letters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0316-remove-duplicate-letters) |
@@ -308,6 +309,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0316-remove-duplicate-letters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -476,4 +478,8 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
