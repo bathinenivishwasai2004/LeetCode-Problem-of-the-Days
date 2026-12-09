@@ -28,6 +28,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0525-contiguous-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0525-contiguous-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0835-image-overlap) |
@@ -194,6 +195,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0682-baseball-game) |
 | [1260-shift-2d-grid](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1260-shift-2d-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Binary Search
@@ -312,6 +314,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0020-valid-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0316-remove-duplicate-letters) |
+| [0682-baseball-game](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0682-baseball-game) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
