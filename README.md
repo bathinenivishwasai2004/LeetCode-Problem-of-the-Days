@@ -295,6 +295,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0344-reverse-string](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0392-is-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0940-distinct-subsequences-ii) |
+| [1021-remove-outermost-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -315,6 +316,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0042-trapping-rain-water](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0316-remove-duplicate-letters) |
 | [0682-baseball-game](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0682-baseball-game) |
+| [1021-remove-outermost-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
@@ -485,4 +487,5 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
