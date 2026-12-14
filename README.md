@@ -56,6 +56,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1991-find-the-middle-index-in-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -124,6 +125,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [1563-stone-game-v](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1872-stone-game-viii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -329,6 +331,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | ------- |
 | [0835-image-overlap](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1260-shift-2d-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Enumeration
 |  |
