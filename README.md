@@ -157,6 +157,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | ------- |
 | [0011-container-with-most-water](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0042-trapping-rain-water) |
@@ -429,6 +430,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Tree
 |  |
