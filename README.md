@@ -431,6 +431,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0707-design-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0707-design-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Tree
 |  |
@@ -472,6 +473,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0303-range-sum-query-immutable) |
+| [0707-design-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0707-design-linked-list) |
 ## Pigeonhole Principle
 |  |
 | ------- |
