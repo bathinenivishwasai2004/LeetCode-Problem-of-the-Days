@@ -16,21 +16,13 @@ class Solution {
             count++;
             temp = temp.next;
         }
-        int index;
-        if (count % 2 == 0) {
-            index = (count / 2) + 1;
-        } else {
-            index = (int) Math.ceil(count / 2.0);
-        }
+        
+        int middle = count / 2;
 
         temp = head;
-        for(int i = 1; i <= index;i++){
-            if(i == index){
-                head = temp;
-            }else{
-                temp = temp.next;
-            }
+        for(int i = 0; i < middle;i++){
+            temp = temp.next;
         }
-        return head;
+        return temp;
     }
 }
