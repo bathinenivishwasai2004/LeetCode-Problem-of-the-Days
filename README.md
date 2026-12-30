@@ -170,6 +170,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0350-intersection-of-two-arrays-ii](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0633-sum-of-square-numbers) |
+| [0876-middle-of-the-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1089-duplicate-zeros) |
@@ -436,6 +437,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0160-intersection-of-two-linked-lists](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0160-intersection-of-two-linked-lists) |
 | [0328-odd-even-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Tree
 |  |
