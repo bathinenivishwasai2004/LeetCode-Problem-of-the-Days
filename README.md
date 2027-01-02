@@ -177,6 +177,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0881-boats-to-save-people](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1089-duplicate-zeros) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -330,6 +331,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0682-baseball-game](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -452,6 +454,7 @@ Consistently solving daily coding challenges to improve problem-solving skills. 
 | [0707-design-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/VishwaSai8022/LeetCode-Problem-of-the-Days/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Tree
 |  |
 | ------- |
